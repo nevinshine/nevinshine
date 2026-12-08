@@ -5,17 +5,17 @@ nevin@fedora-lab:~/systems-lab$ ./identity_matrix.sh
 
 ! USER_ID :   Nevin Shine (uid=1000)
 ! CONTEXT :   Systems Researcher
-! FOCUS   :   Operating Systems, Runtime Systems &
-              Systems Security Research
+! CONTEXT :   Systems Security Researcher
+! FOCUS   :   Linux Kernel Security & Operating Systems
 
 + [0x01] CORE ARCHITECTURE
 --------------------------------------------------------
-  > Strategy   : Layered systems design, deterministic execution,
-                 explicit ownership & lifecycle management
-  > Tech Stack : C, Rust, LLVM, ELF, eBPF/XDP, Virtualization,
-                 RISC-V, Verilog
-  > Objective  : Building operating system, runtime and systems
-                 research infrastructure from kernel to userspace
+  > Strategy   : Kernel-level policy enforcement, process isolation,
+                 memory protection and privilege separation
+  > Tech Stack : C, Rust, Linux Kernel, LSM, eBPF, BPF CO-RE,
+                 XDP, KVM, QEMU, LLVM
+  > Objective  : Researching and building security mechanisms
+                 across the Linux kernel and operating system
 
 ┌───────────────────────────────────────────────────────────────────┐
 │  [0x02]  SYSTEMS LAB & RESEARCH PROJECTS                          │
