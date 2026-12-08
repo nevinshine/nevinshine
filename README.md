@@ -21,37 +21,28 @@ nevin@fedora-lab:~/systems-lab$ ./identity_matrix.sh
 │  [0x02]  SYSTEMS LAB & RESEARCH PROJECTS                          │
 ├──────────────┬────────────────────────────────────────────────────┤
 │              │                                                    │
-│   Kernel     │  Atlas            Research Operating System        │
-│   Loader     │  Aether           Dynamic ELF Runtime Loader       │
-│   Runtime    │  libatlas         Runtime & System ABI             │
-│   Library    │  libc             C Standard Library               │
+│   Kernel     │  Atlas            Experimental x86 Operating OS    │
+│   Runtime    │  S-Runtime        Seccomp & eBPF-LSM Defense       │
+│   Compiler   │  Sentinel-CC      LLVM Syscall Enforcement         │
 │              │                                                    │
 ├──────────────┼────────────────────────────────────────────────────┤
 │              │                                                    │
-│   Security   │  Sentinel Stack   Runtime Security Research        │
-│   Compiler   │  Sentinel-CC      LLVM Enforcement Research        │
 │   Hypervisor │  Sentinel VMI     VMI & Virtualization             │
 │   Network    │  Hyperion XDP     AF_XDP Networking                │
 │   Analysis   │  Sentinel-KV      LLVM IR Analysis                 │
 │   Hardware   │  TCA Prototype    Capability Architecture          │
-│   Firmware   │  Sentinel PMP     RISC-V PMP Research              │
 │              │                                                    │
 ├──────────────┴────────────────────────────────────────────────────┤
 │                                                                   │
 │  STATUS                                                           │
 │  ──────                                                           │
 │  Atlas            ██████████  active       Kernel Architecture    │
-│  Aether           ██████████  active       Runtime Loader         │
-│  libatlas         ██████████  active       Runtime ABI            │
-│  libc             █████████░  active       C Runtime              │
-│                                                                   │
-│  Sentinel Stack   ████████░░  research     Runtime Security       │
+│  S-Runtime        ███████░░░  research     Runtime Security       │
 │  Sentinel-CC      ███████░░░  research     LLVM Enforcement       │
 │  Hyperion XDP     ██████████  running      AF_XDP Dataplane       │
 │  Sentinel VMI     ███████░░░  research     Hypervisor VMI         │
 │  Sentinel-KV      ██████░░░░  experimental LLVM IR Analysis       │
 │  TCA Prototype    ███████░░░  prototype    Capability Hardware    │
-│  Sentinel PMP     ██████░░░░  research     RISC-V PMP             │
 │                                                                   │
 └───────────────────────────────────────────────────────────────────┘
 
@@ -60,16 +51,18 @@ nevin@fedora-lab:~/systems-lab$ ./identity_matrix.sh
   # LANGUAGES:   C | Rust | Go | Python | Verilog | RISC-V/x86 ASM
 
   # SYSTEMS:     Kernels | Scheduling | Virtual Memory
-                 ELF | Dynamic Linking | Runtime ABI
-                 Process Lifecycle | Loaders | libc
+                 ELF | System Calls | Process Lifecycle
+                 Memory Protection | Process Isolation
 
   # COMPILERS:   LLVM | Linkers | IR | Code Generation
+                 Syscall Instrumentation | Static Analysis
 
   # HARDWARE:    RISC-V | Verilog | Virtualization
-                 eBPF | XDP
+                 KVM | eBPF | XDP
 
-  # RESEARCH:    Operating Systems | Runtime Systems
-                 Systems Security | Capability Systems
+  # RESEARCH:    Operating Systems | Kernel Security
+                 Runtime Security | Virtualization Security
+                 Memory Protection | Privilege Separation
 
 ! [0x04] UPLINK ESTABLISHED
 --------------------------------------------------------
