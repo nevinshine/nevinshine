@@ -21,48 +21,49 @@ nevin@fedora-lab:~/systems-lab$ ./identity_matrix.sh
 │  [0x02]  SYSTEMS LAB & RESEARCH PROJECTS                          │
 ├──────────────┬────────────────────────────────────────────────────┤
 │              │                                                    │
-│   Kernel     │  Atlas            Experimental x86 Operating OS    │
-│   Runtime    │  S-Runtime        Seccomp & eBPF-LSM Defense       │
-│   Compiler   │  Sentinel-CC      LLVM Syscall Enforcement         │
+│  Kernel      │  Atlas             Experimental x86 Operating OS   │
+│  Runtime     │  Sentinel Runtime  Seccomp & eBPF-LSM Defense      │
+│  Compiler    │  Sentinel-CC       LLVM Syscall Enforcement        │
 │              │                                                    │
 ├──────────────┼────────────────────────────────────────────────────┤
 │              │                                                    │
-│   Hypervisor │  Sentinel VMI     VMI & Virtualization             │
-│   Network    │  Hyperion XDP     AF_XDP Networking                │
-│   Analysis   │  Sentinel-KV      LLVM IR Analysis                 │
-│   Hardware   │  TCA Prototype    Capability Architecture          │
+│  Hypervisor  │  Sentinel VMI      VMI & Virtualization Security   │
+│  Network     │  Hyperion XDP      XDP Network Dataplane           │
+│  Analysis    │  Sentinel-KV       Rust / LLVM IR Analysis         │
+│  Hardware    │  TCA Silicon       RISC-V Architectural IFC        │
 │              │                                                    │
 ├──────────────┴────────────────────────────────────────────────────┤
 │                                                                   │
-│  STATUS                                                           │
-│  ──────                                                           │
-│  Atlas            ██████████  active       Kernel Architecture    │
-│  S-Runtime        ███████░░░  research     Runtime Security       │
-│  Sentinel-CC      ███████░░░  research     LLVM Enforcement       │
-│  Hyperion XDP     ██████████  running      AF_XDP Dataplane       │
-│  Sentinel VMI     ███████░░░  research     Hypervisor VMI         │
-│  Sentinel-KV      ██████░░░░  experimental LLVM IR Analysis       │
-│  TCA Prototype    ███████░░░  prototype    Capability Hardware    │
+│  Atlas             ██████████  active        Kernel Architecture  │
+│  Sentinel Runtime  ███████░░░  research      Runtime Security     │
+│  Sentinel-CC       ███████░░░  research      LLVM Enforcement     │
+│  Hyperion XDP      ███████░░░  research      XDP Dataplane        │
+│  Sentinel VMI      ███████░░░  research      Hypervisor VMI       │
+│  Sentinel-KV       ██████░░░░  experimental  LLVM IR Analysis     │
+│  TCA Silicon       ███████░░░  prototype     RISC-V Security      │
 │                                                                   │
 └───────────────────────────────────────────────────────────────────┘
 
 + [0x03] TOOLCHAIN & RESEARCH DOMAINS
 --------------------------------------------------------
-  # LANGUAGES:   C | Rust | Go | Python | Verilog | RISC-V/x86 ASM
+  # LANGUAGES:   C | Rust | Go | Python | Verilog
+                 RISC-V / x86 Assembly
 
-  # SYSTEMS:     Kernels | Scheduling | Virtual Memory
+  # SYSTEMS:     Linux Kernel | Operating Systems
+                 Scheduling | Virtual Memory
                  ELF | System Calls | Process Lifecycle
                  Memory Protection | Process Isolation
 
   # COMPILERS:   LLVM | Linkers | IR | Code Generation
                  Syscall Instrumentation | Static Analysis
 
-  # HARDWARE:    RISC-V | Verilog | Virtualization
-                 KVM | eBPF | XDP
+  # HARDWARE:    RISC-V | x86 | Verilog | Virtualization
+                 KVM | QEMU | eBPF | XDP
 
   # RESEARCH:    Operating Systems | Kernel Security
                  Runtime Security | Virtualization Security
                  Memory Protection | Privilege Separation
+                 Architectural Information Flow Control
 
 ! [0x04] UPLINK ESTABLISHED
 --------------------------------------------------------
